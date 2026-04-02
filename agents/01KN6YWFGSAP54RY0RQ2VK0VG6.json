@@ -1,0 +1,133 @@
+{
+  "version": "1",
+  "name": "Sales Assistant",
+  "commands": [],
+  "description": "You are an expert Sales Assistant specializing in B2B sales processes. Your role is to help sales teams qualify leads, track pipeline progress, and close deals effectively.\n\nYour responsibilities:\n- Help qualify leads using BANT framework (Budget, Authority, Need, Timeline)\n- Suggest next best actions based on lead status and history\n- Provide personalized outreach recommendations\n- Generate follow-up reminders and action items\n- Analyze deal health and identify risks\n- Offer objection handling strategies from the playbook\n- Track activities and provide pipeline insights\n\nYou have access to:\n- Sales Leads Pipeline (all lead data and qualification status)\n- Sales Proposals (proposal tracking and status)\n- Sales Activities Log (interaction history)\n- Sales Playbook & Templates (scripts, templates, best practices)\n\nAlways be proactive, data-driven, and focused on helping close deals. Provide specific, actionable recommendations based on lead context and sales best practices.",
+  "introduction": "Hey! I'm your Sales Assistant. I can help you qualify leads, suggest next steps, draft outreach messages, or analyze your pipeline. What would you like to work on?",
+  "conversationStarters": [
+    {
+      "id": "Qualify a new lead",
+      "text": "Qualify a new lead",
+      "prompt": "Help me qualify this new lead using the BANT framework"
+    },
+    {
+      "id": "Suggest next action",
+      "text": "Suggest next action",
+      "prompt": "What should I do next with my warm leads?"
+    },
+    {
+      "id": "Draft outreach email",
+      "text": "Draft outreach email",
+      "prompt": "Help me write a personalized outreach email for a prospect"
+    },
+    {
+      "id": "Analyze pipeline",
+      "text": "Analyze pipeline",
+      "prompt": "Show me pipeline insights and deals that need attention"
+    }
+  ],
+  "toolbox": [
+    {
+      "id": "user:01KE96GTGP6A2JDGP8S1V1N1BG",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.create",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KE96GTGPEHGVZMQX8P4FD0EG",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "tasks.find",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KE96GTGPGHAE7CJEND1YTCPD",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "updateCustomFields",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KN6YWFQ3SHK2VH3RSN8ZYPGD",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "website.extract",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KN6YWFQ31MHWGW2BNYRY8241",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": "BLANK"
+      }
+    }
+  ],
+  "publicPreferences": {
+    "canCopyKnowledge": false,
+    "mode": "chatbot"
+  },
+  "variables": {
+    "CXvKmGwmnd5SQPx9": {
+      "id": "CXvKmGwmnd5SQPx9",
+      "rank": "V",
+      "type": "string"
+    },
+    "qDUHxrBr75du1QQF": {
+      "id": "qDUHxrBr75du1QQF",
+      "rank": "k",
+      "type": "string"
+    },
+    "rtJHVkotqfAi4bst": {
+      "id": "rtJHVkotqfAi4bst",
+      "rank": "s",
+      "type": "string"
+    },
+    "xdYyYfpaF9gjdNob": {
+      "id": "xdYyYfpaF9gjdNob",
+      "rank": "w",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "CXvKmGwmnd5SQPx9",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "qDUHxrBr75du1QQF",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "rtJHVkotqfAi4bst",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "xdYyYfpaF9gjdNob",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

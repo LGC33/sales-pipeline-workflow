@@ -1,0 +1,192 @@
+{
+  "version": "2",
+  "flowTitle": "Lead Qualification & Routing",
+  "trigger": {
+    "valid": false,
+    "displayName": "New Lead Added",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "BLANK",
+      "triggerName": "task.added",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-e5f6-7890-abcd-111111111111",
+      "valid": true,
+      "displayName": "Analyze Lead Quality",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "BLANK",
+        "actionName": "ai.categorize",
+        "input": {
+          "input": "Company: {{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead1\"] }}, Industry: {{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead7\"] }}, Deal Value: {{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead6\"] }}, Notes: {{ trigger[\"nodeText\"] }}",
+          "output": {
+            "type": "custom",
+            "schema": {
+              "type": "object",
+              "required": [
+                "leadScore",
+                "recommendedAction",
+                "qualificationNotes"
+              ],
+              "properties": {
+                "leadScore": {
+                  "enum": [
+                    "hot",
+                    "warm",
+                    "cold"
+                  ],
+                  "type": "string",
+                  "description": "Lead temperature based on urgency, budget signals, and pain severity"
+                },
+                "recommendedAction": {
+                  "type": "string",
+                  "description": "Specific next step for this lead (e.g., 'Schedule discovery call within 24 hours', 'Send personalized email with case study')"
+                },
+                "qualificationNotes": {
+                  "type": "string",
+                  "description": "Key insights about budget, authority, need, and timeline"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "b2c3d4e5-f6a7-8901-bcde-222222222222",
+      "valid": false,
+      "displayName": "Update Lead Score",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "BLANK",
+        "actionName": "updateCustomFields",
+        "input": {
+          "fields": {
+            "@lead5": {
+              "data": {
+                "value": "{{ a1b2c3d4-e5f6-7890-abcd-111111111111[\"leadScore\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@lead5"
+            }
+          },
+          "nodeId": "{{ trigger[\"nodeId\"] }}",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "CXvKmGwmnd5SQPx9"
+          }
+        }
+      }
+    },
+    {
+      "name": "c3d4e5f6-a7b8-9012-cdef-333333333333",
+      "valid": false,
+      "displayName": "Log Initial Capture",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "BLANK",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@act1": {
+              "data": {
+                "value": "{{ trigger[\"nodeId\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@act1"
+            },
+            "@act2": {
+              "data": {
+                "value": "{{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead1\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@act2"
+            },
+            "@act3": {
+              "data": {
+                "value": "email"
+              },
+              "rank": "2",
+              "fieldId": "@act3"
+            },
+            "@act4": {
+              "data": {
+                "value": "{{ a1b2c3d4-e5f6-7890-abcd-111111111111[\"qualificationNotes\"] }}"
+              },
+              "rank": "3",
+              "fieldId": "@act4"
+            }
+          },
+          "content": "New lead captured - {{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead1\"] }}",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "xdYyYfpaF9gjdNob"
+          }
+        }
+      }
+    },
+    {
+      "name": "d4e5f6a7-b8c9-0123-def1-444444444444",
+      "valid": false,
+      "displayName": "Create Follow-up Task",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "BLANK",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@act1": {
+              "data": {
+                "value": "{{ trigger[\"nodeId\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@act1"
+            },
+            "@act2": {
+              "data": {
+                "value": "{{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead1\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@act2"
+            },
+            "@act3": {
+              "data": {
+                "value": "follow-up"
+              },
+              "rank": "2",
+              "fieldId": "@act3"
+            }
+          },
+          "content": "{{ a1b2c3d4-e5f6-7890-abcd-111111111111[\"recommendedAction\"] }} - {{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead1\"] }}",
+          "dueDate": "2026-01-08T10:00:00.000Z",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "xdYyYfpaF9gjdNob"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "CXvKmGwmnd5SQPx9": {
+      "id": "CXvKmGwmnd5SQPx9",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    },
+    "xdYyYfpaF9gjdNob": {
+      "id": "xdYyYfpaF9gjdNob",
+      "rank": "k",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

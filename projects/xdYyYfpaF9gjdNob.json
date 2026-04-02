@@ -1,0 +1,4061 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "text": {
+          "ops": [
+            {
+              "insert": "Sales Activities Log"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "55dad37c-25a3-4d4d-a01a-e67620ef69d3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - TechFlow Solutions"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "11111111-1111-1111-1111-111111111111",
+              "@act2": "TechFlow Solutions",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "BUDGET: Budget already approved for Q1, aligned with deal value of 45,000. AUTHORITY: Spoke directly with CTO Sarah Chen, a strong decision-maker or key stakeholder. NEED: Clear need for a project management solution tailored to a 50-person engineering team; likely pain around coordination, visibility, and delivery tracking. TIMELINE: Stated as ASAP, within an already-approved Q1 window, indicating immediate buying intent and urgency."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "32e03c12-9478-4d66-84f7-b151cf36dc17",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Schedule a discovery call within 24 hours with CTO Sarah Chen to scope requirements, confirm implementation plan for a 50-person engineering team, and move directly into proposal/POC alignment for Q1. - TechFlow Solutions"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "11111111-1111-1111-1111-111111111111",
+              "@act2": "TechFlow Solutions",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ecd1209c-36cf-4fe3-ba49-32a951600ee2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - HealthCare Plus"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "22222222-2222-2222-2222-222222222222",
+              "@act2": "HealthCare Plus",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "Strong interest expressed in workflow automation with a VP of Operations (high authority) directly engaged. Demo already requested and tentatively scheduled for next week, indicating clear need and active evaluation timeline. Deal value of 28,000 suggests a meaningful budget. Focus next on clarifying specific operational pain points, existing systems, decision-making process, and full buying committee before the demo."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3c467c64-6e6c-4017-be22-224215396fc5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Confirm and schedule the demo within the next 24 hours, prepare a tailored workflow automation demo for healthcare operations, and send a brief agenda plus relevant case study in advance. - HealthCare Plus"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "22222222-2222-2222-2222-222222222222",
+              "@act2": "HealthCare Plus",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6dcc4f80-24d4-41ff-87e6-c9d914be3bab",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - GreenEnergy Co"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "33333333-3333-3333-3333-333333333333",
+              "@act2": "GreenEnergy Co",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "BANT looks strong. Budget: Deal value of 62,000 and active pricing discussion indicate budget is likely allocated or under serious consideration. Authority: Primary decision maker identified as CEO Lisa Wong, which satisfies authority. Need: GreenEnergy Co in the energy sector suggests a strong business case if the solution improves efficiency, compliance, or cost savings; they’ve progressed to proposal stage, indicating validated need. Timeline: Proposal sent 3 days ago and they are already engaging on pricing, suggesting decision is imminent (days to a couple of weeks). Focus follow-up on ROI, total cost of ownership, and any discount or terms levers, and aim to confirm decision timeline during the call."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f48b2cc6-36e6-4605-b957-61c4c15cd133",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Schedule a follow-up call with CEO Lisa Wong within the next 24 hours to address pricing questions directly, confirm perceived value vs. cost, and secure a verbal go/no-go decision or clear next steps. - GreenEnergy Co"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "33333333-3333-3333-3333-333333333333",
+              "@act2": "GreenEnergy Co",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "dcfc66a2-7108-44d6-9b3f-5f56e4e37bf8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - RetailHub Networks"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "44444444-4444-4444-4444-444444444444",
+              "@act2": "RetailHub Networks",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "Prospect is a Marketing Director at a retail chain, indicating strong authority or significant influence in the buying process. They are actively evaluating multiple vendors, confirming an existing need and current buying motion, but budget is unclear and must be qualified. Deal value of 18,000 suggests a mid-sized opportunity likely within typical marketing budget ranges. Next step is to understand their budget range, decision timeline, key success metrics, and who else is involved in the selection, then position your offering against competitors on those criteria."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "86291acd-e6b2-439f-8807-65677bc30161",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Schedule a discovery call within the next 2–3 days to clarify budget, decision process, and evaluation criteria, and follow up with a tailored email summarizing how you differentiate from competing vendors. - RetailHub Networks"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "44444444-4444-4444-4444-444444444444",
+              "@act2": "RetailHub Networks",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d553709e-d484-4f51-8644-4875bb7ea339",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - FinServe Analytics"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "55555555-5555-5555-5555-555555555555",
+              "@act2": "FinServe Analytics",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "Deal size is substantial (85k) and they are already in contract negotiation with legal review underway, indicating strong intent and internal buy-in. Target close date is the end of the month, so timeline is short and well-defined. Budget appears approved or at least earmarked given the advanced stage. Primary risk is legal/terms friction and potential slippage beyond month-end; focus on accelerating legal alignment and getting executive sponsorship to prioritize review and signature."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8692a968-0623-44c0-8d86-1b34bacf8155",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Coordinate with their legal team and your legal/sales leadership to resolve open terms and aim to secure signatures before the end of the week; schedule a specific contract review call and send a redlined version with clear options on any contentious clauses. - FinServe Analytics"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "55555555-5555-5555-5555-555555555555",
+              "@act2": "FinServe Analytics",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ccfea1d7-ef0c-420b-8809-1afa45ea3551",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-07T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM export attached yet.\n\nPaste or upload the active leads (a table, CSV, screenshot, or CRM export is fine) with at least:\n- Lead name\n- Last contact date / last activity\n- Lead status or temperature (e.g., hot/warm/cold, MQL/SQL)\n- Stage (e.g., discovery, demo done, proposal sent)\n- Any notes on proposals sent or next steps\n\nThen I’ll:\n1. Flag leads that match:\n   - No contact in ≥3 days\n   - Marked as hot / high-intent\n   - Proposal sent but no response\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “no activity in 5 days after proposal sent”)  \n   - A specific recommended action, including:\n     - Suggested channel (email, phone, LinkedIn, etc.)\n     - Timing (e.g., “today / within 2 hours”)\n     - A short follow-up message template you can use or adapt."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9a361a60-9f70-4e68-b5f7-f3a75d137899",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-08T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet, so I can’t identify specific leads.\n\nPaste or upload your active sales leads (spreadsheet, table, screenshot, or CRM export), ideally with columns like:\n- Lead name / company  \n- Stage (e.g., New, Qualified, Proposal Sent)  \n- Last contact date  \n- Lead temperature (hot / warm / cold, or a score)  \n- Notes (e.g., “proposal sent”, “demo done”, etc.)\n\nOnce you share that, I’ll return a list of:\n- Lead name  \n- Reason for follow-up (no contact in 3+ days, hot lead, proposal sent no response)  \n- Recommended action (specific next step and suggested message angle)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "10a15d44-65fc-429e-a369-a1345e272c8e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-09T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data included yet.\n\nPlease paste or upload the active leads (or a screenshot/export from your CRM) with at least:\n- Lead name  \n- Last contact date  \n- Stage (e.g., new, contacted, proposal sent, negotiation, closed)  \n- Any “hot”/priority indicator  \n- Notes on whether a proposal has been sent  \n\nThen I’ll identify:\n1) Leads with no recent contact in 3+ days  \n2) Hot leads needing immediate attention  \n3) Leads with proposals sent but no response  \n\nAnd for each one, I’ll list:\n- Lead name  \n- Reason for follow-up  \n- Specific recommended action (what to say/do, and via which channel)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "90645c37-e140-4298-a165-3a92bc6c0b94",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-10T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included yet.\n\nPlease paste or upload the active sales leads (e.g., a table or CRM export with columns like: Lead Name, Last Contact Date, Status/Stage, Proposal Sent (Y/N), Notes). Once I have that, I’ll:\n\n1. Flag leads that:\n   - Haven’t been contacted in 3+ days  \n   - Are marked hot/urgent  \n   - Have proposals sent but no response  \n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead – demo requested,” “Proposal sent 4 days ago, no reply”)  \n   - Specific recommended action (e.g., call vs. email, suggested subject line, key talking points, and timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fa936f9e-c51c-4809-b185-fcc0a86cac21",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-11T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data included yet.\n\nPaste or upload the list of active sales leads (or a CSV / screenshot) with, at minimum, for each lead:\n- Lead name\n- Last contact date\n- Lead status / temperature (e.g., hot, warm)\n- Proposal status (e.g., sent, pending, accepted)\n- Any notes that indicate next steps\n\nThen I’ll:\n1. Flag leads that fit:\n   - No contact in ≥3 days  \n   - Marked as hot / high intent  \n   - Proposal sent but no response\n2. For each flagged lead, list:\n   - Lead name  \n   - Reason for follow-up (which criteria they hit)  \n   - Specific recommended action and message angle (e.g., “light nudge email referencing proposal,” “same-day call to confirm decision timeline,” etc.)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "088ba1ca-22b0-4289-8215-4698949daf2b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-12T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any active sales lead list or data attached yet.\n\nPlease provide the lead details (e.g., a table or notes including lead name, last contact date, status/hotness, and whether a proposal was sent), and I will:\n\n1. Flag which leads need immediate follow-up based on:\n   - No contact in 3+ days  \n   - Marked as hot/urgent  \n   - Proposal sent but no response  \n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up  \n   - Specific recommended action and suggested next step (e.g., email/call content and timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c42feb24-c74a-4b0b-943e-184b643c8e92",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-13T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM details attached yet.\n\nPaste or upload the active sales leads (table/export/screenshot is fine), and I’ll identify which need immediate follow-up based on:\n\n1) No recent contact in 3+ days  \n2) “Hot” status or strong buying signals  \n3) Proposals/quotes sent with no response  \n\nFor each qualifying lead, I’ll return:\n\n- Lead name  \n- Reason for follow-up (e.g., “No contact in 5 days,” “Proposal sent 4 days ago, no reply,” “Marked Hot, last touch 2 days ago”)  \n- Recommended action (specific email/phone/LinkedIn step + timing and brief message angle)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "089fc41d-e04a-4dcc-a1ff-585720a3efd8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-14T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included in your message.\n\nPaste or upload the active sales leads (spreadsheet export, CRM screenshot, or a simple text list with columns like: Lead Name, Last Contact Date, Lead Status/Temperature, Proposal Sent (Y/N), Last Activity/Notes), and I’ll:\n\n1. Flag leads that need immediate follow‑up based on:\n   - No recent contact in 3+ days\n   - Marked as “hot” / high intent\n   - Proposal sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow‑up (e.g., “no contact in 5 days,” “hot lead – requested demo,” “proposal sent 7 days ago, no reply”)  \n   - Specific recommended action (e.g., call + email templates, subject lines, suggested timing, and next step to push them forward)\n\nShare the data and I’ll structure the output in a concise, actionable list you can work through today."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2fbcabac-a432-453a-b9a9-45525e0d2998",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-15T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead data in your message. To give you a precise list of which leads need immediate follow‑up and what to do for each, I’ll need the details of your active leads.\n\nPlease paste (or upload) a list/table/export that includes, for each lead at minimum:\n- Lead name\n- Last contact date (or activity history)\n- Lead status (e.g., New, Working, Hot, Warm, Cold)\n- Whether a proposal/quote has been sent, and date sent\n- Any notes on recent interactions (optional but helpful)\n\nOnce you provide that, I will:\n1. Flag leads that:\n   - Have no recent contact in 3+ days, or  \n   - Are marked as “Hot” (or equivalent) needing fast attention, or  \n   - Have proposals sent with no response.\n2. For each flagged lead, list:\n   - Lead name  \n   - Reason for follow-up (e.g., “no contact in 5 days,” “proposal sent 7 days ago, no reply,” “hot lead: requested demo time”)  \n   - Specific recommended action (e.g., “call with X script angle,” “send proposal follow-up email,” “book demo via Calendly link,” etc.).\n\nIf you prefer, you can also describe 5–10 key leads in text, and I’ll work from that."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7bdcbb90-9e46-433a-a116-cbb54d002fb7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-16T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details yet.\n\nPaste or upload the active sales leads (spreadsheet, table, CRM export, or even a simple list with last-contact dates, status, and notes), and I will:\n\n1. Identify which leads match:\n   - No recent contact in 3+ days  \n   - Hot leads needing immediate attention  \n   - Proposals sent but no response  \n\n2. For each lead needing attention, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “no contact in 5 days,” “hot + requested demo,” “proposal sent 7 days ago, no reply”)  \n   - Specific recommended action, including:\n     - Channel (email/call/LinkedIn, etc.)\n     - When to contact (e.g., “today,” “within 2 hours”)\n     - A short follow-up script or key points to mention if you’d like."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3892b734-44e2-41d2-bd43-7bdaa7fb422d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-17T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included yet. Please paste or upload the information about your active sales leads (e.g., a table, CRM export, or list with last-contact dates, lead status, and proposal status), and I’ll:\n\n1. Flag which leads need immediate follow-up based on:\n   - No recent contact in 3+ days  \n   - “Hot” / high-intent status  \n   - Proposal sent but no response  \n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up  \n   - Specific recommended action and suggested next step (e.g., call vs. email, sample message theme)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "66dc855c-98da-4cc1-b5ec-a4af882459f8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-18T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet.\n\nPaste or upload the list of active sales leads (or a screenshot/CRM export) that includes, ideally:\n- Lead name\n- Last contact date / recent activity\n- Lead status (e.g., hot, warm, cold)\n- Notes on proposals sent or stage (e.g., “proposal sent 1/15, no reply”)\n\nOnce you provide that, I’ll:\n1. Flag all leads needing immediate follow-up based on:\n   - No contact in 3+ days\n   - Marked as hot / high intent\n   - Proposal sent but no response\n2. For each flagged lead, give:\n   - Lead name  \n   - Reason for follow-up (e.g., “Hot lead, last contact 5 days ago, proposal sent 3 days ago, no reply”)  \n   - Specific recommended action (e.g., call vs email, suggested message angle/timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8cb4ed74-778f-48d4-8224-6c8d340c28ed",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-19T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message. To identify which leads need immediate follow-up and suggest actions, I’ll need some data about your active leads.\n\nYou can paste a table or list with fields like (use whatever you have):\n\n- Lead name / company  \n- Stage (e.g., new, contacted, demo completed, proposal sent, negotiation, etc.)  \n- Last contact date  \n- Lead temperature (hot / warm / cold) or any priority indicator  \n- Notes (e.g., “Proposal sent 1/15, waiting on CFO”, “Asked for demo recording”, etc.)\n\nExample format you could paste:\n\n- Acme Corp – Stage: Proposal Sent – Last contact: 2026-01-10 – Temp: Hot – Notes: Waiting on legal review  \n- Beta Systems – Stage: Discovery – Last contact: 2026-01-17 – Temp: Warm – Notes: Needs follow-up call  \n- …\n\nOnce you share the lead info, I’ll return a focused list like:\n\n- Lead name  \n  - Reason for follow-up (e.g., “No contact in 5 days and marked as hot”)  \n  - Recommended action (e.g., “Call today; reference proposal section on pricing and ask for decision timeline”)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8a4d6d37-e4f7-4cbd-ac6c-92252797aba0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-20T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM details attached yet. Please paste or upload the active sales leads data (or a screenshot/export from your CRM) that includes at least:\n\n- Lead name  \n- Last contact date or recent activity  \n- Lead status/temperature (e.g., hot/warm/cold, MQL/SQL)  \n- Proposal status (e.g., sent, pending, accepted, no response)  \n\nOnce you provide that, I’ll:\n\n1. Identify:\n   - Leads with no contact in 3+ days  \n   - Hot leads marked as urgent or recently engaged  \n   - Leads with proposals sent but no response  \n\n2. For each lead needing attention, list:\n   - Lead name  \n   - Reason for follow-up (which condition they meet)  \n   - Specific recommended action (channel, message angle, and timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b6197e8e-89b3-43f4-a1d7-f7842c5b6cc2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-21T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet. To identify which leads need immediate follow-up and suggest actions, I’ll need the data you’re working from.\n\nPlease paste or upload your active sales leads with, at minimum, for each lead:\n- Lead name\n- Last contact date and type (call, email, meeting, demo, etc.)\n- Current stage (e.g., new, qualified, proposal sent, negotiation, etc.)\n- Any notes on temperature (e.g., hot, warm, cold) or explicit interest\n- Whether a proposal/quote has been sent and when\n\nOnce you share that, I’ll return a structured list like:\n\n- Lead name  \n  - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead requested pricing yesterday,” “Proposal sent 7 days ago, no response”)  \n  - Recommended action (e.g., “Call with specific agenda,” “Short check-in email with subject line suggestion,” “Follow-up on proposal with value recap and urgency hook”)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7183caeb-410d-4dbb-832a-a87d3578179d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-22T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet.\n\nPaste (or upload) the active sales leads data (CRM export, spreadsheet, or a simple list with last-contact date, status, and proposal info), and I will:\n\n1. Identify which leads meet your criteria:  \n   - No contact in 3+ days  \n   - Marked as hot/priority and needing immediate attention  \n   - Proposal sent but no response\n\n2. For each qualifying lead, provide:  \n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead, demo completed but no next step,” “Proposal sent 7 days ago – no reply”)  \n   - Specific recommended action (e.g., call script angle, email approach, subject line, and ideal timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "59ba252b-7ed0-4568-9931-e6f7bdab09ee",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-23T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data included in your message.\n\nPaste (or upload) the active leads list or a CRM export (even a simple table) with, at minimum, for each lead:\n- Lead name\n- Last contact date\n- Lead status/temperature (e.g., hot, warm, cold)\n- Proposal status (e.g., sent/accepted/none)\n- Any notes, if available\n\nOnce you provide that, I’ll:\n1. Flag leads that:\n   - Haven’t been contacted in 3+ days\n   - Are marked “hot” or equivalent\n   - Have proposals sent but no response\n2. For each flagged lead, give:\n   - Lead name  \n   - Reason for follow-up (e.g., “Hot lead, last contact 5 days ago” or “Proposal sent 7 days ago, no reply”)  \n   - Specific recommended action (e.g., email/phone/LinkedIn, what to say, suggested timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1bb4b28-a2db-4d51-bd18-483a9b3a51c3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-24T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM details in your message yet.\n\nPaste or upload the list of active sales leads (or a CSV/CRM export) that includes at least:\n- Lead name\n- Last contact date (or activity log)\n- Lead status/temperature (e.g., Hot/Warm/Cold, MQL/SQL)\n- Proposal status (e.g., sent date, pending, accepted)\n- Any key notes (e.g., “asked for pricing,” “awaiting demo,” etc.)\n\nOnce you provide that, I’ll:\n1. Flag leads that match:\n   - No contact in ≥3 days\n   - Marked as Hot / high-intent\n   - Proposal sent but no response\n2. For each flagged lead, output:\n   - Lead name  \n   - Reason for follow-up (e.g., “No response 5 days after proposal”)  \n   - Recommended action (specific email/phone/LinkedIn move and timing)\n\nYou can redact names or sensitive info—just keep consistent identifiers so I can reference each lead clearly."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "13ec497d-5364-4da2-baca-1371c51b76b1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-25T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data attached yet.\n\nPaste or upload the list of active sales leads (or a screenshot/export from your CRM) including at least:\n- Lead name  \n- Last contact date  \n- Lead status/temperature (e.g., hot/warm/cold, MQL/SQL)  \n- Whether a proposal/quote has been sent and when  \n\nOnce you share that, I’ll identify:\n1) Leads with no contact in 3+ days  \n2) Hot leads needing immediate attention  \n3) Leads with proposals sent but no response  \n\n…and for each one I’ll give:\n- Lead name  \n- Reason for follow-up  \n- Specific recommended next action and suggested outreach channel (email/call/LinkedIn/etc.)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "91a8dd24-f0ef-4faa-ace0-e5069ddd7165",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-26T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data attached yet.\n\nPaste or upload your active leads (or a table/export) that includes at least:\n- Lead name\n- Last contact date\n- Lead status / temperature (e.g., Hot, Warm, Cold)\n- Proposal status (e.g., Sent, Accepted, No response)\n- Any relevant notes (optional)\n\nOnce you share that, I’ll:\n1) Flag leads with:\n   - No contact in ≥3 days  \n   - Marked as hot / urgent  \n   - Proposal sent but no response  \n2) For each flagged lead, provide:\n   - Lead name  \n   - Reason it needs follow-up (e.g., “No contact in 5 days; proposal sent 4 days ago, no reply”)  \n   - A specific recommended action, including:\n     - Channel (call, email, LinkedIn, etc.)\n     - Suggested timing\n     - Brief message angle or script you can use."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4ad9aa25-dfe2-461f-a0ef-e427f7155fa0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - abc"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "4cabea45-2cde-419e-9086-e807cd0bf404",
+              "@act2": "abc",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "No industry specified, no deal value indicated (0), and no notes provided. There is no evidence of budget, urgency, or defined need. The opportunity is currently unqualified and should be treated as a low-priority lead until more information is gathered about their requirements, decision-maker(s), and project timing."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0f2ae966-395d-4203-bf56-a36ef052fcc8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Send a brief, friendly outreach email asking clarifying questions about their goals, budget range, and timeline before investing further sales time. - abc"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "4cabea45-2cde-419e-9086-e807cd0bf404",
+              "@act2": "abc",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "de77a341-e164-4efd-ab85-739839e17cc2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-27T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet.\n\nPlease paste or upload the list of active sales leads (spreadsheet, CRM export, screenshot, or a simple table/text) with at least:\n- Lead name\n- Last contact date\n- Lead status or temperature (e.g., hot/warm/cold, stage)\n- Whether a proposal/quote has been sent and when\n- Any relevant notes (optional)\n\nOnce I have that, I’ll identify:\n1) Leads with no contact in 3+ days  \n2) Clearly hot leads needing immediate attention  \n3) Leads with proposals sent but no response  \n\nAnd for each that fits, I’ll return a concise list like:\n\n- Lead name: ACME Corp  \n  - Reason: No contact in 5 days; proposal sent 4 days ago, no reply.  \n  - Recommended action: Send brief check‑in email referencing the proposal, ask for 15‑minute call this week; if no response in 2 days, follow up with a call.\n\nShare the data in whatever format is easiest, and I’ll process it."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4d661b14-cabe-42e6-853b-0bc9edc84bd8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-28T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet. Please paste or upload the active sales leads (spreadsheet excerpt, CRM export, or a simple table/text with: lead name, last contact date, lead status/temperature, and proposal status), and I’ll:\n\n1. Flag which leads need immediate follow-up based on:\n   - No contact in ≥3 days  \n   - Marked as hot/urgent/opportunity at risk  \n   - Proposal sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No reply 5 days after proposal”)  \n   - Specific recommended action (e.g., “Call today with X script angle + follow-up email template”)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e63b185d-9c9c-4810-9249-e4b5c55a8c50",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-29T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached.\n\nPaste or upload your active sales leads (spreadsheet, table, CRM export, or even a simple list with last-contact dates, status, and notes), and I’ll:\n\n1. Identify leads that match:\n   - No recent contact in 3+ days  \n   - Marked as “hot,” “urgent,” or with imminent close dates  \n   - Proposals/quotes sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (which criterion it hits)  \n   - Specific recommended action (e.g., phone vs. email, suggested message angle, timing).\n\nYou can redact any sensitive information; I only need:\n- Lead name/ID  \n- Last activity date  \n- Lead status (hot/warm/cold, stage)  \n- Whether a proposal/quote was sent and when  \n- Any brief notes on previous conversations."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1f841b89-f5c7-49ac-b56e-4105fb07e649",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-30T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM/export data attached yet.\n\nPlease paste or upload the active sales leads (e.g., a table, CRM export, or notes including: lead name, last contact date, status/hotness, and whether a proposal was sent). Once I have that, I’ll:\n\n1. Flag leads that:\n   - Haven’t been contacted in 3+ days\n   - Are marked as hot / high-intent\n   - Have proposals sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days, proposal sent on Jan 20, marked Hot”)  \n   - Specific recommended action (channel, message angle, timing, and next step)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9c018074-2bda-4675-9936-ef02b111b2f8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-01-31T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet.\n\nPaste (or upload) your active sales leads with at least:\n- Lead name\n- Last contact date / activity notes\n- Lead temperature (hot/warm/cold, or equivalent)\n- Proposal status (sent/not sent, date sent)\n\nOnce you provide that, I’ll:\n1) Flag leads that:\n   - Haven’t been contacted in 3+ days  \n   - Are marked hot and need immediate attention  \n   - Have proposals sent but no response  \n2) For each flagged lead, give:\n   - Lead name  \n   - Reason for follow-up  \n   - Specific recommended next action (e.g., call/email script outline and timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c8c15a1c-c1fd-489d-9fec-e892df67d0ec",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-01T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data attached yet.\n\nPlease either:\n- Paste the list of active leads (including last contact date, lead status/temperature, and whether a proposal was sent), or  \n- Upload a screenshot/export (CSV, table, or CRM view).\n\nOnce I have that, I’ll:\n1. Filter for:\n   - No contact in ≥3 days  \n   - Marked “hot” / “high intent”  \n   - Proposal sent, no reply  \n2. For each qualifying lead, return a concise summary:\n   - Lead name  \n   - Reason for follow-up (e.g., “hot lead, last contact 5 days ago,” “proposal sent 4 days ago, no reply”)  \n   - Specific recommended action (exact email/call approach, timing, and objective)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "11fefcc3-a393-4e12-821e-b99cf6b69ddc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-02T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet.\n\nPlease paste or upload the list of active sales leads (CRM export, spreadsheet, screenshot, or text) including, ideally:\n- Lead name\n- Last contact date / last activity\n- Stage (e.g., new, qualified, proposal sent)\n- Notes on interest level (hot/warm/cold) if available\n- Any notes about proposals sent / pending\n\nOnce I have that, I’ll:\n1) Flag all leads that:\n   - Have no contact in 3+ days\n   - Are marked hot / high intent\n   - Have proposals sent but no response\n2) For each such lead, provide:\n   - Lead name\n   - Reason they need follow-up\n   - Specific recommended action (email/call/script angle and timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "88e4f9c2-05dc-4887-a775-dac3d785ccb9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-03T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included yet. Please paste or upload the information about your active sales leads (e.g., a table, CRM export, or notes with last-contact dates, status, and proposal info), and I’ll:\n\n1. Scan for:\n   - No contact in ≥3 days  \n   - Hot/priority leads  \n   - Proposals sent with no response  \n\n2. For each lead that qualifies, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “no contact in 5 days,” “proposal sent 7 days ago, no reply”)  \n   - Specific recommended action and message angle (e.g., call vs. email, suggested subject line and key points)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1948d271-3f37-4b02-a2bf-36483b622f5c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-04T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or data attached yet, so I can’t identify specific leads.\n\nIf you provide the list (spreadsheet, table, CRM export, or even a pasted summary) with at least:\n- Lead name\n- Last contact date\n- Lead status/temperature (e.g., hot/warm/cold)\n- Proposal status (e.g., “proposal sent,” “awaiting signature”)\n\n…I’ll return a structured list like:\n\n- Lead name  \n- Reason for follow-up (no contact in X days / hot lead / proposal sent no response)  \n- Recommended action (exact email/phone script and next step)\n\nYou can paste the data directly here, or share a screenshot and I’ll extract what I can."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "96bf42fc-5fd4-4b95-be25-245321601510",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-05T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included in your message.\n\nPaste (or upload) your active sales leads with at least:\n- Lead name\n- Last contact date\n- Lead status / stage (e.g., new, qualified, proposal sent)\n- Any notes on interest level (e.g., “hot,” “requested demo,” “waiting on proposal”)\n\nWith that, I’ll:\n1. Flag leads with:\n   - No contact in 3+ days\n   - Marked as “hot” or clear high interest\n   - Proposal sent but no response\n2. For each flagged lead, provide:\n   - Lead name\n   - Reason it needs follow-up (which rule it triggered)\n   - Specific next action (e.g., call/email, suggested message angle, timing)\n\nYou can share it as a simple table, spreadsheet export, or text list."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b3f33f77-d678-4584-b08c-fc664881f5ee",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-06T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or data attached yet.\n\nPlease provide the details of your active sales leads (a table, CRM export, or even a simple list with: lead name, last contact date, lead status/temperature, and proposal status), and I’ll:\n\n1) Flag leads with:\n   - No recent contact in 3+ days  \n   - Marked “hot” or similar  \n   - Proposals sent but no response  \n\n2) For each flagged lead, give:\n   - Lead name  \n   - Reason for follow-up (e.g., “no contact in 5 days,” “hot lead from webinar,” “proposal sent 7 days ago, no reply”)  \n   - Specific recommended action (e.g., call script angle, email subject & brief messaging focus, next step to drive decision)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "71b26e92-a671-4050-a0d2-22e2f40debef",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-07T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet. Please paste or upload the active sales leads (spreadsheet, table, CRM export, or a simple list with last-contact date, lead status, and proposal status), and I’ll:\n\n1. Flag which leads need immediate follow-up based on:\n   - No recent contact in 3+ days  \n   - Marked as “hot” / high-intent  \n   - Proposal sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “no touch in 5 days,” “proposal sent 7 days ago,” “hot lead with no next step”)  \n   - Specific recommended action (e.g., call vs. email, suggested message angle, when to follow up)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f251e223-327a-4c72-ba93-1299795094e2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-08T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or data attached yet.\n\nPlease paste or upload the active sales leads (spreadsheet, CRM export, or a simple list including: lead name, last contact date, status/temperature, and proposal status if applicable). Once I have that, I’ll:\n\n1. Flag leads that:\n   - Have no contact in ≥ 3 days\n   - Are marked as hot/priority\n   - Have proposals sent with no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead with open questions,” “Proposal sent 7 days ago, no reply”)  \n   - Recommended action with a specific next step and message angle (e.g., quick call vs. email, suggested email script outline, or LinkedIn touch)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "43c2b41c-04c7-462b-83d4-6b6f968c8efe",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-09T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM export attached yet.\n\nPaste or upload your active leads (spreadsheet, table, CRM export, or even a simple list with: Lead name, last contact date, stage, notes like “hot,” “proposal sent,” etc.), and I’ll:\n\n1. Identify all leads that meet at least one of these:\n   - No recent contact in ≥3 days  \n   - Marked hot / high intent  \n   - Proposal sent but no response yet  \n\n2. For each qualifying lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead requested demo,” “Proposal sent 7 days ago, no reply”)  \n   - A specific recommended action, such as:\n     - Call vs. email vs. LinkedIn message\n     - Suggested timing (e.g., “today,” “within 2 hours,” “before end of day”)\n     - A short follow-up script or email template if you’d like\n\nYou can redact or anonymize names if needed (e.g., “Lead A – SaaS – US – Proposal on 2/1”)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1ac187cd-fe72-435b-8f37-df85ce3782e6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-10T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM details attached yet.\n\nPaste or upload your active sales leads (spreadsheet export, table, CRM screenshot, or simple list including: lead name, last contact date, stage/temperature, and proposal status), and I’ll:\n\n1. Flag which leads need immediate follow-up based on:\n   - No recent contact in 3+ days  \n   - Marked as “hot” or equivalent  \n   - Proposal sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days; proposal sent 2/3, no reply”)  \n   - Recommended action with a concrete next step (e.g., call vs. email, sample script focus, subject line, timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d9588a18-8d2e-446a-8832-2cb5f766e512",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-11T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead data included yet. Please paste or upload the list of active sales leads (or a screenshot/CSV export/CRM report) that includes at least:\n\n- Lead name  \n- Last contact date (or activity notes)  \n- Lead status / temperature (e.g., hot, warm, cold)  \n- Proposal status (e.g., sent, pending, accepted)  \n\nOnce I have that, I’ll return a list of only the leads needing attention, each with:\n\n- Lead name  \n- Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead stalled,” “Proposal sent 7 days ago; no response”)  \n- Specific recommended action (e.g., call/email script focus, timing, channel, subject line angle)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c9bfc443-128d-46bc-9681-6238f4381ff5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-12T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message.\n\nPaste or upload the active sales leads list (CRM export, table, screenshot, or bullets) including at least:\n- Lead name\n- Last contact date / last activity\n- Lead status or temperature (e.g., hot/warm/cold, MQL/SQL)\n- Proposal status (sent? date sent?)\n- Any notes on next steps\n\nOnce I have that, I’ll:\n1. Flag:\n   - Leads with no contact in 3+ days  \n   - “Hot” leads  \n   - Leads with proposals sent but no response\n2. For each flagged lead, give:\n   - Lead name  \n   - Reason for follow-up (which condition it meets)  \n   - Specific recommended action (what to do, how to reach out, and suggested timing)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5b773ae4-4944-4dd3-9686-5fcfa6100eab",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-13T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t have the list of active sales leads yet. Please paste or upload the lead list (or a CRM export) that includes at least:\n\n- Lead name  \n- Last contact date (or recent activity notes)  \n- Lead status/temperature (e.g., hot/warm/cold, MQL/SQL)  \n- Whether a proposal/quote has been sent and the date, if possible  \n\nOnce I have that, I’ll:\n\n1. Flag leads that fit:\n   - No recent contact in 3+ days\n   - Marked as hot / high intent\n   - Proposal sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “Hot lead, last contact 5 days ago,” “Proposal sent 7 days ago, no reply”)  \n   - Specific recommended action (e.g., call vs. email, suggested subject line, key message to use, next-step ask)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d75fa7ee-9f2f-4fe9-b9c1-1146bc122966",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-14T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM export attached yet.\n\nPlease either:\n- Paste the list of active sales leads (including last-contact date, status, and notes), or  \n- Upload a screenshot/export from your CRM.\n\nOnce I have that, I’ll:\n1) Flag leads with no contact in 3+ days.  \n2) Identify hot/priority leads needing immediate attention.  \n3) Find leads where proposals were sent but haven’t replied.  \n\nFor each flagged lead, I’ll return:\n- Lead name  \n- Reason for follow-up (e.g., “No contact in 5 days after demo,” “Proposal sent 7 days ago, no reply”)  \n- Specific recommended action (what to do, how to frame the message, and suggested timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0e1b164d-5399-417f-a531-a2b54ef03815",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - ООО \"Снежный барс\""
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "73970fe2-0a37-4849-9254-20e277325b83",
+              "@act2": "ООО \"Снежный барс\"",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "Информация минимальная: неизвестны отрасль, потребность, сроки, ЛПР и реальный статус бюджета. Есть только ориентировочный размер потенциальной сделки (1 250 000), без подтверждения. Лид пока не квалифицирован, требуется базовое BANT-уточнение: есть ли утверждённый бюджет, кто принимает решение, какая конкретно задача/боль, какой желаемый срок запуска проекта."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3103a80c-2de5-4a6b-9f90-86b8c69f799e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Отправить короткое уточняющее письмо/сообщение с 3–5 целевыми вопросами (бюджет, потребность, сроки, ЛPR) и предложением назначить вводный звонок на 15–20 минут - ООО \"Снежный барс\""
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "73970fe2-0a37-4849-9254-20e277325b83",
+              "@act2": "ООО \"Снежный барс\"",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "636f5c21-e703-4ef5-a14e-c85d467f69b0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-16T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead information in your message yet. Please provide the list of active sales leads (a table, CRM export, or even a simple bullet list with: lead name, last contact date, status/temperature, and proposal status if any), and I’ll:\n\n1. Flag which leads need immediate follow-up based on:\n   - No contact in 3+ days  \n   - Marked as “hot” / high intent  \n   - Proposal sent but no response  \n\n2. For each flagged lead, give:\n   - Lead name  \n   - Reason they need follow-up  \n   - Specific recommended next action (e.g., call vs email, suggested message angle, timing).  \n\nYou can paste the data directly here, or upload a screenshot/CSV excerpt and I’ll work from that."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9ce7f839-ce39-4335-b5c9-5feb2f15f022",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-17T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet.\n\nPlease paste or upload the list of active sales leads (including last contact date, lead status/temperature, and proposal status if available). Once I have that, I’ll:\n\n1. Filter for:\n   - No contact in 3+ days  \n   - Hot/urgent leads  \n   - Proposals sent but no response  \n\n2. For each qualifying lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead, requested pricing,” “Proposal sent 7 days ago, no reply”)  \n   - Specific recommended action and suggested next step (e.g., call vs. email, message angle, timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "21c770dc-3425-47fe-95d3-f0b61a8bbc27",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-18T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data in your messages yet.\n\nPaste or upload the list of active sales leads (or a screenshot/CSV export) with at least:\n- Lead name\n- Last contact date and/or activity notes\n- Lead stage (or indicate “hot” if applicable)\n- Whether a proposal/quote has been sent and when\n\nOnce you provide that, I’ll:\n1. Flag which leads need immediate follow‑up based on:\n   - No recent contact in 3+ days  \n   - Marked as hot/urgent  \n   - Proposal sent but no response\n2. For each flagged lead, list:\n   - Lead name  \n   - Reason for follow‑up (e.g., “proposal sent 5 days ago, no reply”)  \n   - Specific recommended action (exact email/phone approach and suggested timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "14a610e2-4b98-4904-b437-3d847791ebc6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-19T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet. Please paste or upload the list of active sales leads (or a CRM export), including at least:\n\n- Lead name  \n- Last contact date (or activity history)  \n- Lead status / temperature (e.g., hot, warm, cold)  \n- Proposal status (e.g., “proposal sent on [date]”)  \n\nOnce you share that, I’ll:\n\n1. Identify leads with:\n   - No recent contact in 3+ days  \n   - Marked as hot / high-intent  \n   - Proposals sent but no response  \n\n2. For each qualifying lead, provide:\n   - Lead name  \n   - Reason for follow-up (which condition it meets and why it’s important now)  \n   - Specific recommended action (e.g., email or call script focus, timing, subject line angle, and next step to request)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f6a0edfe-ef39-4325-9bea-34b9953c607d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-20T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any sales lead data attached or described yet.\n\nPaste or upload the list of active leads (CRM export, table, or notes), ideally including:\n- Lead name / company  \n- Last contact date and type (call, email, demo, proposal)  \n- Lead status (e.g., new, qualified, proposal sent, hot)  \n- Any notes on interest level or next steps  \n\nOnce you share that, I’ll:\n1) Flag leads with no contact in 3+ days  \n2) Highlight “hot” leads needing immediate attention  \n3) Find those with proposals sent but no response  \n\nFor each flagged lead, I’ll output:\n- Lead name  \n- Reason for follow-up  \n- Specific recommended action (e.g., “Call with X script angle,” “Send concise check-in email referencing Y,” “Escalate and schedule demo”)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bacd9351-e75c-48c3-9362-79c5edef3c8f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-21T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or data attached yet.\n\nPaste or upload the list of active sales leads (spreadsheet excerpt, CRM export, or even a simple table/text with: lead name, last contact date, stage/status, and notes like “proposal sent”) and I’ll:\n\n1. Flag which leads need immediate follow-up based on:\n   - No contact in 3+ days  \n   - Marked as hot/urgent  \n   - Proposal sent with no response  \n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason it needs follow-up  \n   - Specific recommended next action (e.g., call script angle, email type, timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "adf13d6e-1b3c-4917-9433-d192c774705f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-22T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM details in your message yet.\n\nPaste or upload the list of active sales leads (or a screenshot/export from your CRM) including, if possible:\n- Lead name / company  \n- Stage (e.g., New, Qualified, Proposal Sent, Negotiation)  \n- Last contact date / last activity  \n- Any indicators of lead temperature (hot/warm/cold, or recent behavior like opened emails, visited pricing page, etc.)  \n- Notes on whether a proposal was sent and when  \n\nOnce you provide that, I’ll:\n1. Scan for:\n   - No contact in ≥3 days  \n   - Hot leads with any sign of urgency  \n   - Proposals sent with no response  \n2. For each lead needing attention, return:\n   - Lead name  \n   - Reason for follow-up (e.g., “Proposal sent 5 days ago, no reply”)  \n   - Specific recommended action (channel, timing, and a suggested message outline/script)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc44c025-92f6-45b9-80c9-157ceec03c1a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-23T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included in your message yet.\n\nPlease paste or upload the active sales leads data (spreadsheet excerpt, CRM export, or even a simple text list with last-contact date, status, and proposal status). Once I have that, I will:\n\n- Identify which leads meet these criteria:  \n  1) No recent contact in 3+ days  \n  2) Marked as hot/urgent  \n  3) Proposal sent but no response  \n\n- For each lead needing attention, provide:\n  - Lead name  \n  - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead – requested demo,” “Proposal sent 7 days ago, no reply”)  \n  - Specific recommended action (e.g., “Call with this script angle,” “Send concise follow-up email referencing X,” “Schedule product demo,” etc.)\n\nYou can share the data in any of these formats:\n- Table (columns like: Lead Name, Status, Last Contact Date, Next Step, Proposal Sent? etc.)\n- Bullet list per lead\n- Screenshot of a CRM page (I can read text in images)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "88ccc3d9-5edc-4da1-85a5-996b9d092bbc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - Samawade"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "ba712412-d60d-4ccc-a5a9-fa3e28bf0555",
+              "@act2": "Samawade",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "Industry is retail with a relatively small deal value (~$5,000) and no notes provided on budget confirmation, authority, specific needs, or implementation timeline. Lead is currently unqualified; more information is needed on who the decision-maker is, what retail challenges they’re facing, and whether they have a defined project and budget in the near term."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c674e461-ca6d-48ed-9fb8-4aef75cd1bb2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Send an introductory email to clarify needs, decision-makers, and timeline, and request a brief discovery call. - Samawade"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "ba712412-d60d-4ccc-a5a9-fa3e28bf0555",
+              "@act2": "Samawade",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "963c3932-4239-4c46-8145-57b38a732a08",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-24T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM export attached yet, so I’ll outline exactly what I need and how I’ll structure the answer. Then you can paste the data, and I’ll fill it in.\n\nPlease provide your active sales leads in any of these formats:\n- A table (copied from a spreadsheet/CRM), or  \n- A list for each lead with fields like:  \n  - Lead name  \n  - Last contact date  \n  - Lead status (e.g., Hot/Warm/Cold)  \n  - Proposal sent? (yes/no, with date if possible)  \n  - Any recent notes (optional)\n\nExample format you can paste:\n\n- Lead: Acme Corp  \n  - Last contact: 2026-02-18  \n  - Status: Hot  \n  - Proposal: Sent 2026-02-20, no reply  \n  - Notes: Asked for revised pricing\n\n- Lead: Beta Industries  \n  - Last contact: 2026-02-10  \n  - Status: Warm  \n  - Proposal: Not yet sent  \n  - Notes: Waiting for internal approval\n\nOnce you share your leads, I’ll respond with a list like:\n\n1) Lead name  \n   - Reason for follow-up: (e.g., “No contact in 5 days and marked Hot”)  \n   - Recommended action: (e.g., “Call today with a brief value reminder and ask if they had a chance to review the proposal; if no answer, follow with a concise email summarizing next steps.”)\n\nSend the lead data and I’ll identify:\n1) Leads with no recent contact in 3+ days  \n2) Hot leads needing immediate attention  \n3) Leads where a proposal was sent but there’s been no response  \n\n…then give specific, practical follow-up actions for each."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a3d276a0-55e2-4e74-9c08-8805ccaa8d9b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-25T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data in your message yet.\n\nPaste or upload the active sales leads (e.g., a table/export from your CRM with columns like: Lead Name, Last Contact Date, Stage, Proposal Sent? Hot/Warm/Cold, Notes), and I will:\n\n1. Identify:\n   - Leads with no recent contact in 3+ days  \n   - Hot leads flagged as high priority  \n   - Leads with proposals sent but no response  \n\n2. For each lead needing attention, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead post-demo,” “Proposal sent 7 days ago, no reply”)  \n   - Specific recommended action (e.g., call vs. email, suggested message angle, timing, and next step to request)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8a245c03-1312-4644-b039-23229bd2bf47",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-26T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet.\n\nPlease paste or upload the list of active sales leads (a table, CRM export, notes, etc.) including at least:\n- Lead name\n- Last contact date / last activity\n- Lead status or temperature (e.g., hot, warm, cold)\n- Whether a proposal/quote has been sent and when\n- Any key notes (e.g., “demo done”, “waiting on budget”, “asked for time to review”)\n\nOnce you provide that, I’ll:\n1. Flag all leads that:\n   - Have no recent contact in 3+ days, or\n   - Are marked “hot” (or equivalent), or\n   - Have a proposal sent but no response.\n2. For each flagged lead, give:\n   - Lead name  \n   - Reason it needs follow-up  \n   - Specific recommended action (with example email/call script if you’d like)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a2b10702-1b59-4812-96ab-3d36fa138133",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-27T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM details in your message. Paste (or describe) your active sales leads with at least:\n\n- Lead name  \n- Last contact date / last activity  \n- Lead status or temperature (e.g., hot, warm, cold)  \n- Whether a proposal/quote has been sent and when  \n\nI’ll then identify which leads need immediate follow-up and give you, for each:\n\n- Lead name  \n- Reason for follow-up (e.g., no contact in 3+ days, hot lead, proposal sent but no response)  \n- Specific recommended action (what to say/do and via which channel)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b32cc434-46ce-415a-9b54-dc629dfc1711",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-02-28T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included in your message yet.\n\nPaste or upload the details of your active sales leads (e.g., a table or CRM export with columns like Lead Name, Last Contact Date, Status, Proposal Sent Y/N, Lead Temperature, Notes), and I will:\n\n1. Identify which leads need immediate follow-up based on:\n   - No recent contact in 3+ days  \n   - Marked as “hot” / high intent  \n   - Proposal sent but no response\n\n2. For each lead needing attention, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “no contact in 5 days,” “hot lead visited pricing page,” “proposal sent 7 days ago; no reply”)  \n   - Specific recommended action (what to do and sample outreach angle/message)\n\nYou can redact any sensitive information (e.g., full names or company names) and use placeholders if needed."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d0ffd727-916d-4dfb-9a72-02f261402ff6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-02T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or data included in your message. To identify which leads need immediate follow-up and what to do next, I need the details of your active sales leads.\n\nPlease paste or upload a list/table of leads with (ideally):\n- Lead name / company\n- Last contact date and type (call, email, meeting, demo, etc.)\n- Lead status (e.g., New, Qualified, Proposal Sent, Negotiation, Closed)\n- Any notes on interest level (e.g., “hot”, “requested demo”, “budget approved”)\n- Whether a proposal/quote has been sent and the date\n\nOnce you share that, I’ll return a concise list where each entry includes:\n- Lead name  \n- Reason for follow-up (e.g., “no contact in 4 days,” “hot lead,” “proposal sent 7 days ago; no response”)  \n- Specific recommended action (e.g., “call with X script focus,” “short nudge email,” “send calendar link,” “loop in decision-maker,” etc.)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2bf7234d-9f2d-4484-a02e-df23e56d7621",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-03T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM details attached yet.\n\nPaste or upload your active sales leads (spreadsheet, table, CRM export, or even a simple list with last-contact dates, stage, and notes), and I’ll return a concise list like:\n\n- Lead name  \n- Reason for follow-up (no contact in 3+ days, hot lead, proposal sent/no response)  \n- Recommended action (specific email/phone/touchpoint suggestion and timing)\n\nOnce you share the data, I’ll map it to your three criteria and outline exact next steps for each lead needing attention."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4f523e2b-789f-4485-a181-d94142c23ccf",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-04T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data attached yet.\n\nPaste or upload the active leads (spreadsheet, CRM export, table, or even a simple list with columns like: Lead Name, Last Contact Date, Lead Status/Temperature, Proposal Sent? (Y/N), Last Activity/Note), and I’ll:\n\n1. Flag which leads need immediate follow-up based on:\n   - No recent contact in ≥3 days  \n   - Marked “hot” / high-intent  \n   - Proposal sent but no response  \n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days; proposal sent 3 days ago, no reply”)  \n   - Specific recommended action (e.g., phone call with script focus, follow-up email angle, next step to propose, subject line suggestions)  \n\nYou can redact or anonymize sensitive info (e.g., use Lead A, Lead B, etc.) and I’ll still build the prioritization and actions."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ab217cf6-1c37-4dda-9208-31a59ff602d7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-05T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included in your message yet.\n\nPaste or upload the list of active sales leads (spreadsheet, table, CRM export, or even just text with last-contact dates, status, and proposal info), and I will:\n\n1. Identify which leads need immediate follow-up based on:\n   - No recent contact in 3+ days  \n   - Marked as hot / high-intent  \n   - Proposal sent but no response  \n\n2. For each lead needing attention, provide:\n   - Lead name  \n   - Reason for follow-up  \n   - Recommended specific action (e.g., call/email script focus, timing, channel)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "539d40f2-cd4c-4496-b09d-114515d823e5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-06T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included yet. To identify which leads need immediate follow-up and suggest specific actions, I’ll need the data you’re working from.\n\nPlease paste (or upload) your active lead list, including as much of the following as you have:\n\n- Lead name / company  \n- Lead status or temperature (e.g., hot, warm, cold)  \n- Date of last contact (or sequence of last few touchpoints)  \n- Whether a proposal/quote has been sent, and the date  \n- Any key notes (e.g., “demo completed,” “verbal yes,” “waiting on budget,” etc.)\n\nOnce you share that, I’ll return a structured list like:\n\n- Lead Name:  \n  - Reason for follow-up: (e.g., “No contact in 5 days and previously flagged as hot”)  \n  - Recommended action: (e.g., “Call today before noon with X subject; if no answer, send concise follow-up email referencing Y and proposing Z next step.”)\n\nYou can paste a table, a CRM export, or even bullet points—I’ll parse it from there."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bec890e4-5bca-4848-acf6-3600b8d5f985",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-07T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data in your message.\n\nPaste (or upload) your active leads with at least:\n- Lead name\n- Last contact date (or activity history)\n- Lead status/temperature (e.g., hot/warm/cold, MQL/SQL)\n- Whether a proposal/quote has been sent and when\n\nOnce you share that, I’ll:\n1. Flag which leads meet:\n   - No contact in 3+ days  \n   - Marked as hot / high-intent  \n   - Proposal sent with no response  \n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (which criteria they hit)  \n   - Specific, ready-to-send recommended action (email or call script + next step)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4964c29f-b2ae-4768-9d57-63887b52bb07",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-08T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included in your message.\n\nPaste or upload the active sales leads (spreadsheet excerpt, CRM export, table, or even a simple list with last-contact dates, status, and proposal info), and I’ll:\n\n1. Flag leads that:\n   - Haven’t been contacted in 3+ days  \n   - Are marked as hot/urgent  \n   - Have proposals sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason it needs follow-up  \n   - Specific recommended action (e.g., call/email script focus, next step to propose, timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8838c853-e43b-4d7e-bf67-1447325ffb93",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-09T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details yet.\n\nPaste or upload your active sales leads (spreadsheet, CRM export, or a simple table/text with: lead name, last contact date, status/temperature, and proposal status), and I’ll:\n\n1. Flag leads that:\n   - Haven’t been contacted in 3+ days  \n   - Are marked as hot / high intent  \n   - Have proposals sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead – demo requested,” “Proposal sent 7 days ago, no reply”)  \n   - Specific recommended action, including:\n     - What channel to use (email/phone/LinkedIn)  \n     - Suggested timing (e.g., “today,” “within 2 hours”)  \n     - A short follow-up angle (e.g., “confirm decision timeline,” “answer objections,” “nudge on proposal”)  \n\nShare the data in any simple format and I’ll structure the follow-up plan."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a8c29249-6b98-44fb-81f2-57d55e115a6d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-10T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message.\n\nPaste (or upload) the list of active sales leads, including at least:\n- Lead name\n- Last contact date\n- Lead status/temperature (e.g., hot, warm, cold)\n- Notes on proposals (sent? when? response?)\n- Any key context (deal size, close date, next steps)\n\nOnce I have that, I’ll:\n1. Flag leads that need immediate follow-up based on:\n   - No recent contact in 3+ days\n   - Marked as “hot” or urgent\n   - Proposal sent but no response\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (tied to the 3 criteria)  \n   - Specific recommended action (message angle, channel, and timing)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4fac39da-fa12-49b3-9d34-ca73aa1ce62f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-11T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data attached yet.\n\nPaste or upload the list of active sales leads (or a CRM export) including at least:\n- Lead name\n- Last contact date\n- Stage / status (e.g., “Hot,” “Proposal Sent,” “Discovery,” etc.)\n- Any notes on last activity\n\nOnce you share that, I’ll:\n1) Flag leads with:\n   - No recent contact in 3+ days\n   - “Hot” or similar status\n   - “Proposal sent” stage with no response\n2) For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days,” “Hot lead just requested demo,” “Proposal sent 7 days ago, silent”)  \n   - Specific recommended action (exact email or call angle, timing, and next-step objective)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5403b74a-afe2-4827-83f7-1d0989196fad",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-12T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead data in your message. Please paste or upload the list of active sales leads (or a CRM export / table) including at least:\n\n- Lead name  \n- Last contact date or activity  \n- Lead status or temperature (e.g., hot/warm/cold or stage)  \n- Whether a proposal/quote has been sent (and date, if possible)\n\nOnce you share that, I’ll identify:\n\n1) Leads with no recent contact in 3+ days  \n2) “Hot” leads needing immediate attention  \n3) Leads with proposals sent but no response  \n\nAnd for each that needs action, I’ll provide:\n- Lead name  \n- Reason for follow-up  \n- Specific recommended action (including suggested channel and message angle)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3581e9f7-9849-421a-9c29-c5def61ee06f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - 4uhf"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "b6710887-72c5-41c3-8e35-f976030d3db7",
+              "@act2": "4uhf",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "High indicative deal value (~$608k) suggests strategic opportunity, but there is no information yet on pain points, budget ownership, authority, or timeline. OT industry often has critical reliability and security needs, which can translate to strong urgency once pain is confirmed. Lead should be treated as potentially high-value but not fully qualified; priority is to identify the buyer group, confirm budget availability and decision criteria, and understand implementation timeframe."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d7854ba9-44b0-4c9e-85ea-9e858ef9eacc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Send a concise, personalized outreach to identify key stakeholders and schedule a discovery call within 48 hours to clarify needs, scope, and decision process for a ~600k engagement. - 4uhf"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "b6710887-72c5-41c3-8e35-f976030d3db7",
+              "@act2": "4uhf",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5ec12bba-cb34-46cd-aaca-123e73cc6e26",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - Saudi Digital Marketer"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "c1e234bb-f824-44ac-9a50-831207cd7887",
+              "@act2": "Saudi Digital Marketer",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "High potential deal value (~$50k) in a fast-growing, ROI-driven space (AI automations for a digital marketing company). Need, budget, and use cases are implied but not explicitly confirmed; no timeline or decision-maker info is provided. Next step is to qualify BANT: confirm budget ownership and approval limits, identify key decision‑makers (marketing lead, operations, or founder), uncover specific workflows to automate, and establish urgency (e.g., campaign scale, hiring constraints, or cost‑saving targets). Currently a warm lead due to strong deal size and industry fit but missing concrete signals on timeline and authority."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c9d2e04c-2073-4b5b-8e1b-7ac76c075574",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Reach out within 24 hours to schedule a discovery call focused on scope and ROI of AI automations, and prepare a rough value/impact model for a $50k engagement. - Saudi Digital Marketer"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "c1e234bb-f824-44ac-9a50-831207cd7887",
+              "@act2": "Saudi Digital Marketer",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0b49e4f-a084-43ae-a01b-d55871dc7a82",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-13T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see the list of active sales leads included in your message. Please paste or upload:\n\n- The lead list (names)\n- Last contact date or activity\n- Lead status (e.g., new, qualified, proposal sent, hot, nurturing)\n- Any notes such as “proposal sent,” “demo done,” “verbal yes,” etc.\n\nWith that, I’ll:\n\n1. Filter leads that match:\n   - No recent contact in 3+ days  \n   - Marked as hot / high intent  \n   - Proposal sent but no response  \n2. For each qualifying lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No response 5 days after proposal”)  \n   - Specific recommended action (e.g., call vs. email, suggested message angle, timing)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3d14e255-bb01-4151-966a-90757671da82",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-14T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet.\n\nPlease paste or upload the active sales leads (e.g., a table or CRM export with columns like Lead Name, Last Contact Date, Stage, Proposal Sent?, Notes), and I’ll:\n\n1. Filter for:\n   - No contact in 3+ days  \n   - “Hot” or high-intent leads  \n   - Proposals sent with no response  \n\n2. For each qualifying lead, provide:\n   - Lead name  \n   - Reason it needs follow-up (which criteria it triggered)  \n   - Specific recommended action (channel, message angle, and timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc2e345d-51f4-44d6-af40-5711838234ff",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-15T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM data attached yet.\n\nPaste or upload the list of active sales leads (or a CRM export), including at least:\n- Lead name  \n- Last contact date and/or recent activity notes  \n- Lead status/temperature (e.g., Hot, Warm, Cold)  \n- Proposal status (e.g., “Proposal sent on [date]”)  \n\nOnce you provide that, I’ll return a concise table for leads needing attention with:\n- Lead name  \n- Reason for follow-up (no contact in 3+ days, hot lead, proposal sent no response)  \n- Specific recommended action and sample next step (email/call/LinkedIn, timing, and key message)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9c96fac4-41bd-4656-9c51-1bfe560bdce2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-16T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet. To identify which leads need immediate follow-up and what actions to take, I’ll need the information about your active sales leads.\n\nPlease paste (or upload) a list/table that includes, for each lead, as much of the following as you have:\n\n- Lead name / company\n- Stage (e.g., New, Qualified, Proposal Sent, Negotiation, etc.)\n- Lead temperature (e.g., Hot/Warm/Cold, or score)\n- Date of last contact (call, email, meeting)\n- Any notes on:  \n  - Proposal sent? (yes/no, date)  \n  - Recent activity (opened email, clicked proposal, visited site, etc.)  \n\nOnce you provide that, I will:\n\n1. Flag leads that:\n   - Have **no contact in 3+ days**,  \n   - Are **marked hot / high-intent**,  \n   - Have **proposals sent but no response**.\n2. For each flagged lead, give:\n   - **Lead name**\n   - **Reason for follow-up** (e.g., “Hot lead, last contact 5 days ago, proposal sent and unopened”)\n   - **Specific recommended action** (e.g., call vs. email, suggested subject line or call script angle, timing, and what to ask for next)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c6dc603b-65c5-41cf-8ca1-28cf43eeb34e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-17T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet. Please paste or upload the active sales leads (or a CRM export / table) with at least:\n\n- Lead name\n- Last contact date and/or activity notes\n- Lead status (e.g., hot/warm/cold, opportunity stage)\n- Whether a proposal/quote has been sent and when\n\nOnce I have that, I’ll:\n1. Flag leads with:\n   - No contact in 3+ days  \n   - Marked as hot / urgent  \n   - Proposal sent but no response\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason it needs follow‑up  \n   - Specific, tailored next action (e.g., email/phone script focus, timing, and objective)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a43973f-70d8-49e1-aa3f-849ee6bf1415",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-18T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet.\n\nPlease paste or upload the active sales leads data (spreadsheet extract, CRM report, or even a simple table/text) including at least:\n- Lead name\n- Last contact date\n- Lead status / temperature (e.g., hot, warm, proposal sent, etc.)\n- Any notes on proposals sent or recent activity\n\nOnce you share that, I’ll:\n1. Filter for:\n   - No contact in ≥3 days\n   - “Hot” status or equivalent\n   - Proposals sent with no response\n2. For each matching lead, provide:\n   - Lead name  \n   - Reason for follow-up (which condition it triggered and brief context)  \n   - Specific recommended action (exact outreach channel, suggested timing, and an example message angle/script if you’d like)\n\nPaste the data and I’ll get started."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "12e4d149-704e-4bf4-b8ff-cdaa7eeb6f1e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New lead captured - LILLZ"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "8dd28c9e-819b-409e-8957-e7f5fa2532e8",
+              "@act2": "LILLZ",
+              "@act3": {
+                "type": "Select",
+                "optionId": "email"
+              },
+              "@act4": "No industry specified, no deal value, and no notes provided, so there is no clear indication of budget, need, or timeline. This appears to be an unqualified or placeholder record. Next step is to qualify basic BANT: what problem they’re trying to solve, whether budget exists, who the decision maker is, and if there is any defined timeline."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "207b16ce-930b-4a8d-bc7e-08c36f50a303",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Send a light-touch outreach email to clarify their needs, potential project scope, and budget, and ask if there’s an active initiative you can help with. - LILLZ"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act1": "8dd28c9e-819b-409e-8957-e7f5fa2532e8",
+              "@act2": "LILLZ",
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b95c5212-803b-44ba-a7b1-d86f9b9b6e19",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-19T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet.\n\nPaste or upload the active sales leads (a table, CRM export, screenshot, or even a text list with last-contact dates, stage, notes, etc.), and I’ll:\n\n1. Scan for:\n   - No recent contact in 3+ days  \n   - “Hot” leads (e.g., high intent, short timeline, key decision-maker engaged)  \n   - Proposals sent but no response  \n\n2. For each lead that qualifies, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “Proposal sent 5 days ago, no reply”)  \n   - Recommended action (specific email/call task, and suggested message angle)\n\nShare the data and I’ll generate the prioritized follow-up list."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fa48c87d-7e1e-439b-86dc-e6ad48a8f12d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-20T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet, so I can’t evaluate specific leads.\n\nPaste or upload your active leads (spreadsheet, CRM export, or even a simple table/text) including at least:\n- Lead name  \n- Last contact date  \n- Lead status / temperature (e.g., hot/warm/cold, MQL/SQL, etc.)  \n- Proposal status (e.g., sent, viewed, pending, signed)  \n- Any notes on recent activity\n\nOnce you share that, I’ll return a structured list like:\n\n- **Lead name:**  \n  - **Reason for follow-up:** (e.g., “No contact in 5 days and marked as hot,” or “Proposal sent 4 days ago, no response.”)  \n  - **Recommended action:** (e.g., specific email/phone approach, timing, suggested message angle.)\n\nIf you prefer, you can just paste a small table, for example:\n\n| Lead Name | Last Contact | Status | Proposal Status | Notes |\n|----------|--------------|--------|-----------------|-------|\n| ACME Co  | 2026-03-15   | Hot    | Proposal sent   | Demo done, verbal interest |\n| Beta Inc | 2026-03-10   | Warm   | None            | Asked for pricing ballpark |\n\nand I’ll process it from there."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4065c6a6-cbd6-4ab9-8fdf-20b5a254b770",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-21T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet.\n\nPaste (or upload) your active sales leads with at least:\n- Lead name\n- Last contact date or activity\n- Stage (e.g., new, qualified, proposal sent, negotiation, etc.)\n- Any “hot” indicators (e.g., requested demo, urgent timeline)\n- Notes on whether a proposal/quote has been sent and when\n\nWith that, I’ll identify:\n1) Leads with no recent contact (3+ days),\n2) Hot leads needing immediate attention,\n3) Leads with proposals sent but no response,\n\nand for each one provide:\n- Lead name  \n- Reason for follow-up  \n- Specific recommended action (email/phone/script angle and urgency)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e6d6d1ef-4d46-48a0-8331-adfd61ed25dd",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-22T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message.\n\nPaste or upload the active sales leads (e.g., a table or export from your CRM with columns like: Lead Name, Last Contact Date, Stage, Lead Temperature, Proposal Sent? Response?, Notes), and I’ll:\n\n1. Filter for:\n   - No recent contact in 3+ days  \n   - Marked as “Hot” / high-intent / high score  \n   - Proposals sent with no response\n\n2. For each lead that meets any of those, I’ll return:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days”, “Hot lead, unanswered demo request”, “Proposal sent 7 days ago, no reply”)  \n   - Specific recommended action (e.g., “Call with this script…”, “Send a pricing-clarification email…”, “LinkedIn touch + value asset…”)\n\nShare the data and I’ll generate the prioritized follow-up list."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "559ef198-d05d-442d-a963-cb67098b8dc3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-23T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet. Please paste or upload the active sales leads data (e.g., a table/export from your CRM, spreadsheet, or a simple list including last contact date, status, and proposal info), and I’ll:\n\n1. Flag all leads that:\n   - Haven’t been contacted in 3+ days  \n   - Are marked as hot / high-intent  \n   - Have proposals sent but no response\n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days”, “Proposal sent 7 days ago, no reply”, “Marked Hot, last touch 4 days ago”)  \n   - Specific recommended action (e.g., call script angle, email approach, subject line, next step to propose, timing)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4c068065-3c23-436c-9bad-376992ba679e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-24T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet.\n\nPaste (or upload) the list of active sales leads with whatever you have for each (e.g., last contact date, status, stage, notes, proposal dates), and I’ll:\n\n1. Filter for:\n   - No recent contact in 3+ days  \n   - Hot leads flagged as urgent  \n   - Proposals sent but no response  \n\n2. For each lead that meets those criteria, give you:\n   - Lead name  \n   - Reason for follow-up (which criteria it hits, plus brief context)  \n   - Specific recommended action (e.g., call/email script angle, timing, subject line focus)\n\nYou can share it as a table, spreadsheet export, CRM screenshot, or just a text list."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3fe6c13f-17b1-41b0-b35f-46d8fc51aae1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-25T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "Please provide the list of active sales leads for me to analyze and suggest actions."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "830d20fa-0373-45a1-97ed-cd88063ab191",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-26T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details attached yet.\n\nPlease paste or upload the list of active sales leads (or a CRM export, screenshot, or table) that includes, at minimum:\n- Lead name  \n- Last contact date / activity  \n- Stage or status (e.g., “Hot,” “Proposal Sent,” “Discovery,” etc.)  \n- Any notes on proposals, demos, or key next steps\n\nOnce you provide that, I’ll:\n1. Identify which leads meet your criteria:\n   - No contact in ≥3 days  \n   - Marked as “hot” or equivalent  \n   - Proposal sent but no response  \n2. For each qualifying lead, list:\n   - Lead name  \n   - Reason for follow-up (which criterion it meets)  \n   - Specific recommended action (email/phone/LinkedIn, suggested messaging angle, and timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "62baa60b-9ede-4f13-ad2d-ceacb3f738a5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-27T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any sales lead data included.\n\nPaste or upload your active leads list (spreadsheet excerpt, CRM export, or even a simple table/text with: lead name, last contact date, lead status/hotness, proposal status), and I’ll:\n\n1. Identify:\n   - Leads with no contact in 3+ days  \n   - Hot/priority leads  \n   - Leads with proposals sent but no response  \n\n2. For each lead needing attention, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “no response to proposal sent 5 days ago”)  \n   - Specific recommended action (e.g., call script angle, email subject & purpose, next step to push deal forward)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "12cf1142-089f-46e1-926c-ebe792bcff4c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-28T09:00:00.000+01:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet.\n\nPlease paste or upload the active sales leads data (spreadsheet, table, CRM export, or even a text list) including at least:\n- Lead name\n- Last contact date / recent activity notes\n- Lead status or temperature (e.g., hot, warm, cold)\n- Whether a proposal/quote has been sent and when\n\nOnce I have that, I’ll:\n1) Flag leads with:\n   - No recent contact in 3+ days  \n   - Marked as “hot” or equivalent  \n   - Proposal sent but no response  \n2) For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up (e.g., “hot lead, last touch 5 days ago” or “proposal sent 7 days ago, no reply”)  \n   - Specific recommended action (e.g., suggested email/call script and next step)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2cba8232-c65f-4977-a141-7d636c15a311",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-29T10:00:00.000+02:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details in your message yet.\n\nPaste or upload the list of active sales leads (including last contact date, lead status/temperature, and proposal status if available), and I will:\n\n1. Flag which leads need immediate follow-up based on:\n   - No recent contact in 3+ days  \n   - Marked as hot/urgent  \n   - Proposal sent but no response  \n\n2. For each flagged lead, provide:\n   - Lead name  \n   - Reason for follow-up  \n   - Specific recommended action (e.g., call/email script focus, next step to propose, timing)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c02e3f78-2503-4d77-b27e-0dcdb03a620b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-30T09:00:00.000+02:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or details included in your message. To identify which leads need immediate follow-up and what to do next, I’ll need the data you’re working from.\n\nPlease paste (or upload) your active sales leads with, at minimum, for each lead:\n- Lead name\n- Last contact date\n- Lead status (e.g., new, qualified, hot, proposal sent, negotiation)\n- Any notes like: “proposal sent on [date]”, “waiting on demo scheduling”, “verbal yes”, etc.\n\nOnce you share that, I’ll return a list of only the leads needing attention with:\n- Lead name  \n- Reason for follow-up (e.g., “No contact in 5 days and marked hot”, “Proposal sent 7 days ago, no reply”)  \n- Recommended action (specific next step and suggested approach/message)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "13250dee-8c96-4777-9d1d-336e86f51c4f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-03-31T09:00:00.000+02:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any leads or data attached to your message. Please paste or upload the list of active sales leads (or a CRM export / table) that includes at least:\n\n- Lead name  \n- Last contact date (or activity history)  \n- Lead status or temperature (e.g., hot, warm, cold)  \n- Proposal status (e.g., sent, pending, accepted, declined)\n\nOnce you provide that, I’ll:\n\n1. Flag which leads need immediate follow‑up based on:\n   - No recent contact in 3+ days  \n   - Marked as hot / high intent  \n   - Proposal sent but no response  \n\n2. For each flagged lead, list:\n   - Lead name  \n   - Reason for follow‑up (which rule it triggered)  \n   - Specific recommended action (what to do and how to phrase the outreach)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a108a99c-1800-438e-bb59-358619a0e9da",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-04-01T09:00:00.000+02:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any lead list or CRM export attached yet, so I can’t run the analysis directly.\n\nPaste (or upload) your active sales leads with at least:\n- Lead name\n- Last contact date\n- Lead status/temperature (hot/warm/cold or similar)\n- Proposal status (e.g., “proposal sent,” “awaiting signature,” etc.)\n- Any notes if available\n\nOnce you share that, I’ll return a concise list of only the leads that need attention, each with:\n- Lead name  \n- Reason for follow-up (e.g., “no contact in 5 days,” “hot lead – requested demo,” “proposal sent 7 days ago, no reply”)  \n- A concrete recommended action (e.g., “call with this script outline,” “send a nudging email with revised deadline,” “LinkedIn touch plus email,” etc.)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c343edf3-212f-464e-8dd7-aa22fdcd732b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Daily Follow-up Summary - 2026-04-02T09:00:00.000+02:00[Europe/Warsaw]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@act3": {
+                "type": "Select",
+                "optionId": "follow-up"
+              },
+              "@act4": "I don’t see any list or details of your active sales leads yet.\n\nPaste or upload the lead list (or a snapshot from your CRM) including, for each lead at minimum:\n- Lead name\n- Last contact date\n- Stage (e.g., new inquiry, demo completed, proposal sent)\n- Any “hot”/priority flag\n- Notes on proposals sent and responses (if any)\n\nOnce you provide that, I’ll:\n1. Identify which leads meet your criteria:\n   - No contact in 3+ days  \n   - Marked hot / high intent  \n   - Proposal sent but no response  \n2. For each qualifying lead, list:\n   - Lead name  \n   - Reason for follow-up (e.g., “No contact in 5 days, proposal sent 3/25, hot lead”)  \n   - Specific next action and suggested message angle (e.g., brief email/phone script, next step to propose)."
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "fields": {
+      "@act1": {
+        "displayName": "Lead ID",
+        "type": "string"
+      },
+      "@act2": {
+        "displayName": "Company",
+        "type": "string"
+      },
+      "@act3": {
+        "displayName": "Activity Type",
+        "type": "Select",
+        "options": {
+          "call": {
+            "id": "call",
+            "name": "Phone Call",
+            "rank": "0",
+            "color": "#3b82f6"
+          },
+          "email": {
+            "id": "email",
+            "name": "Email",
+            "rank": "1",
+            "color": "#8b5cf6"
+          },
+          "meeting": {
+            "id": "meeting",
+            "name": "Meeting",
+            "rank": "2",
+            "color": "#10b981"
+          },
+          "demo": {
+            "id": "demo",
+            "name": "Demo",
+            "rank": "3",
+            "color": "#f59e0b"
+          },
+          "follow-up": {
+            "id": "follow-up",
+            "name": "Follow-up",
+            "rank": "4",
+            "color": "#ec4899"
+          }
+        }
+      },
+      "@act4": {
+        "displayName": "Notes",
+        "type": "string"
+      },
+      "@act5": {
+        "type": "DateTime",
+        "title": "Completed At"
+      }
+    },
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@act1": {
+            "id": "/attributes/@act1",
+            "fieldPath": "/attributes/@act1",
+            "rank": "z"
+          },
+          "/attributes/@act2": {
+            "id": "/attributes/@act2",
+            "fieldPath": "/attributes/@act2",
+            "rank": "zV"
+          },
+          "/attributes/@act3": {
+            "id": "/attributes/@act3",
+            "fieldPath": "/attributes/@act3",
+            "rank": "zk"
+          },
+          "/attributes/@act4": {
+            "id": "/attributes/@act4",
+            "fieldPath": "/attributes/@act4",
+            "rank": "zs"
+          },
+          "/attributes/@act5": {
+            "id": "/attributes/@act5",
+            "fieldPath": "/attributes/@act5",
+            "rank": "zw"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@act1": {
+            "id": "/attributes/@act1",
+            "fieldPath": "/attributes/@act1",
+            "rank": "z"
+          },
+          "/attributes/@act2": {
+            "id": "/attributes/@act2",
+            "fieldPath": "/attributes/@act2",
+            "rank": "zV"
+          },
+          "/attributes/@act3": {
+            "id": "/attributes/@act3",
+            "fieldPath": "/attributes/@act3",
+            "rank": "zk"
+          },
+          "/attributes/@act4": {
+            "id": "/attributes/@act4",
+            "fieldPath": "/attributes/@act4",
+            "rank": "zs"
+          },
+          "/attributes/@act5": {
+            "id": "/attributes/@act5",
+            "fieldPath": "/attributes/@act5",
+            "rank": "zw"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@act1": {
+            "id": "/attributes/@act1",
+            "fieldPath": "/attributes/@act1",
+            "rank": "z"
+          },
+          "/attributes/@act2": {
+            "id": "/attributes/@act2",
+            "fieldPath": "/attributes/@act2",
+            "rank": "zV"
+          },
+          "/attributes/@act3": {
+            "id": "/attributes/@act3",
+            "fieldPath": "/attributes/@act3",
+            "rank": "zk"
+          },
+          "/attributes/@act4": {
+            "id": "/attributes/@act4",
+            "fieldPath": "/attributes/@act4",
+            "rank": "zs"
+          },
+          "/attributes/@act5": {
+            "id": "/attributes/@act5",
+            "fieldPath": "/attributes/@act5",
+            "rank": "zw"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@act1": {
+            "id": "/attributes/@act1",
+            "fieldPath": "/attributes/@act1",
+            "rank": "z"
+          },
+          "/attributes/@act2": {
+            "id": "/attributes/@act2",
+            "fieldPath": "/attributes/@act2",
+            "rank": "zV"
+          },
+          "/attributes/@act3": {
+            "id": "/attributes/@act3",
+            "fieldPath": "/attributes/@act3",
+            "rank": "zk"
+          },
+          "/attributes/@act4": {
+            "id": "/attributes/@act4",
+            "fieldPath": "/attributes/@act4",
+            "rank": "zs"
+          },
+          "/attributes/@act5": {
+            "id": "/attributes/@act5",
+            "fieldPath": "/attributes/@act5",
+            "rank": "zw"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@act1": {
+            "id": "/attributes/@act1",
+            "fieldPath": "/attributes/@act1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@act2": {
+            "id": "/attributes/@act2",
+            "fieldPath": "/attributes/@act2",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@act3": {
+            "id": "/attributes/@act3",
+            "fieldPath": "/attributes/@act3",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@act4": {
+            "id": "/attributes/@act4",
+            "fieldPath": "/attributes/@act4",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@act5": {
+            "id": "/attributes/@act5",
+            "fieldPath": "/attributes/@act5",
+            "rank": "zw",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@act1": {
+            "id": "/attributes/@act1",
+            "fieldPath": "/attributes/@act1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@act2": {
+            "id": "/attributes/@act2",
+            "fieldPath": "/attributes/@act2",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@act3": {
+            "id": "/attributes/@act3",
+            "fieldPath": "/attributes/@act3",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@act4": {
+            "id": "/attributes/@act4",
+            "fieldPath": "/attributes/@act4",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@act5": {
+            "id": "/attributes/@act5",
+            "fieldPath": "/attributes/@act5",
+            "rank": "zw",
+            "hidden": false
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "calendar",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔍"
+    }
+  }
+}

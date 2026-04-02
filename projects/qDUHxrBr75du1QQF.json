@@ -1,0 +1,370 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "d4e5f6a7-b8c9-0123-def1-234567890123",
+        "text": {
+          "ops": [
+            {
+              "insert": "Sales Playbook & Templates"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "e5f6a7b8-c9d0-1234-ef12-345678901234",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lead Qualification Framework",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f6a7b8c9-d0e1-2345-f123-456789012345",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Budget: Does the prospect have budget allocated?",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a7b8c9d0-e1f2-3456-1234-567890123456",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Authority: Are we talking to the decision maker?",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b8c9d0e1-f2a3-4567-2345-678901234567",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Need: Is there a clear business pain we can solve?",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c9d0e1f2-a3b4-5678-3456-789012345678",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Timeline: When do they need a solution in place?",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "d0e1f2a3-b4c5-6789-4567-890123456789",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Email Templates",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "e1f2a3b4-c5d6-7890-5678-901234567890",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Initial Outreach: Hi [Name], noticed [trigger event]. Quick question about [pain point]...",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f2a3b4c5-d6e7-8901-6789-012345678901",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Follow-up: Wanted to circle back on our conversation. Based on what you shared, here's how we can help...",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a3b4c5d6-e7f8-9012-7890-123456789012",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Proposal Sent: Attached is our proposal for [solution]. Let's schedule 15min to walk through it...",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "b4c5d6e7-f8a9-0123-8901-234567890123",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Objection Handling",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "c5d6e7f8-a9b0-1234-9012-345678901234",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "\"Too expensive\" → Focus on ROI and cost of inaction. What's the cost of not solving this problem?",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d6e7f8a9-b0c1-2345-0123-456789012345",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "\"Need to think about it\" → What specifically do you need to evaluate? Let's address concerns now.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e7f8a9b0-c1d2-3456-1234-567890123456",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "\"Using competitor\" → What's working well? What's missing? Here's what makes us different...",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🌟"
+    }
+  }
+}

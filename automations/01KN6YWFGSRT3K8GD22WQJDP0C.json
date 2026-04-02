@@ -1,0 +1,192 @@
+{
+  "version": "2",
+  "flowTitle": "Auto Proposal Generation",
+  "trigger": {
+    "valid": false,
+    "displayName": "Lead Status Changed",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "BLANK",
+      "triggerName": "task.custom_attribute_updated",
+      "input": {
+        "fieldId": "@lead4",
+        "projectId": {
+          "type": "flow-template-variable-input-type",
+          "id": "CXvKmGwmnd5SQPx9"
+        }
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "b8c9d0e1-f2a3-4567-2345-888888888888",
+      "valid": true,
+      "displayName": "Check if Qualified",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "c9d0e1f2-a3b4-5678-3456-999999999999",
+          "valid": true,
+          "displayName": "If Status is Qualified",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "f6367ed2-4c35-4099-87fe-060ae94df294",
+                        "data": "{{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead4\"] }}",
+                        "comparator": "Qualified"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "d0e1f2a3-b4c5-6789-4567-aaaaaaaaaaaa",
+              "valid": true,
+              "displayName": "Generate Proposal Content",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-openai",
+                "pieceVersion": "BLANK",
+                "actionName": "ai.generate",
+                "input": {
+                  "input": "Company: {{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead1\"] }}, Industry: {{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead7\"] }}, Deal Value: {{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead6\"] }}, Notes: {{ trigger[\"nodeText\"] }}",
+                  "prompt": "Create a professional B2B sales proposal for this lead. Include: 1) Executive Summary highlighting ROI 2) Problem Statement based on their pain points 3) Proposed Solution tailored to their industry 4) Pricing and Timeline 5) Next Steps. Make it compelling and outcome-focused."
+                }
+              }
+            },
+            {
+              "name": "e1f2a3b4-c5d6-7890-5678-bbbbbbbbbbbb",
+              "valid": false,
+              "displayName": "Create Proposal Record",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "BLANK",
+                "actionName": "task.create",
+                "input": {
+                  "fields": {
+                    "@prop1": {
+                      "data": {
+                        "value": "{{ trigger[\"nodeId\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@prop1"
+                    },
+                    "@prop2": {
+                      "data": {
+                        "value": "{{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead1\"] }}"
+                      },
+                      "rank": "1",
+                      "fieldId": "@prop2"
+                    },
+                    "@prop3": {
+                      "data": {
+                        "value": "{{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead6\"] }}"
+                      },
+                      "rank": "2",
+                      "fieldId": "@prop3"
+                    },
+                    "@prop5": {
+                      "data": {
+                        "value": "draft"
+                      },
+                      "rank": "3",
+                      "fieldId": "@prop5"
+                    }
+                  },
+                  "content": "{{ d0e1f2a3-b4c5-6789-4567-aaaaaaaaaaaa[\"result\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "rtJHVkotqfAi4bst"
+                  }
+                }
+              }
+            },
+            {
+              "name": "f2a3b4c5-d6e7-8901-6789-cccccccccccc",
+              "valid": false,
+              "displayName": "Log Proposal Generation",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "BLANK",
+                "actionName": "task.create",
+                "input": {
+                  "fields": {
+                    "@act1": {
+                      "data": {
+                        "value": "{{ trigger[\"nodeId\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@act1"
+                    },
+                    "@act2": {
+                      "data": {
+                        "value": "{{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead1\"] }}"
+                      },
+                      "rank": "1",
+                      "fieldId": "@act2"
+                    },
+                    "@act3": {
+                      "data": {
+                        "value": "demo"
+                      },
+                      "rank": "2",
+                      "fieldId": "@act3"
+                    },
+                    "@act4": {
+                      "data": {
+                        "value": "AI-generated proposal ready for review"
+                      },
+                      "rank": "3",
+                      "fieldId": "@act4"
+                    }
+                  },
+                  "content": "Proposal generated for {{ trigger[\"wjfpk2brM5HYQCMs/fields/@lead1\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "xdYyYfpaF9gjdNob"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "CXvKmGwmnd5SQPx9": {
+      "id": "CXvKmGwmnd5SQPx9",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    },
+    "rtJHVkotqfAi4bst": {
+      "id": "rtJHVkotqfAi4bst",
+      "rank": "k",
+      "type": "string",
+      "format": "taskade-project-id"
+    },
+    "xdYyYfpaF9gjdNob": {
+      "id": "xdYyYfpaF9gjdNob",
+      "rank": "s",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "version": "2",
+  "flowTitle": "Follow-up Reminders",
+  "trigger": {
+    "valid": false,
+    "displayName": "Daily Follow-up Check",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-schedule",
+      "pieceVersion": "BLANK",
+      "triggerName": "schedule.daily",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "e5f6a7b8-c9d0-1234-ef12-555555555555",
+      "valid": false,
+      "displayName": "Find Active Leads",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "BLANK",
+        "actionName": "tasks.find",
+        "input": {
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "CXvKmGwmnd5SQPx9"
+          },
+          "rowsToReturn": "all_matching_rows",
+          "noTasksFoundBehavior": "continue"
+        }
+      }
+    },
+    {
+      "name": "f6a7b8c9-d0e1-2345-f123-666666666666",
+      "valid": true,
+      "displayName": "Generate Follow-up Reminders",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "BLANK",
+        "actionName": "ai.generate",
+        "input": {
+          "input": "{{ e5f6a7b8-c9d0-1234-ef12-555555555555[\"result\"] }}",
+          "prompt": "Based on these active sales leads, identify which ones need immediate follow-up and suggest specific actions for each. Focus on leads with: 1) No recent contact in 3+ days 2) Hot leads needing immediate attention 3) Proposals sent but no response. For each lead needing attention, provide: Lead name, reason for follow-up, and recommended action."
+        }
+      }
+    },
+    {
+      "name": "a7b8c9d0-e1f2-3456-1234-777777777777",
+      "valid": false,
+      "displayName": "Create Daily Follow-up Summary",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "BLANK",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@act3": {
+              "data": {
+                "value": "follow-up"
+              },
+              "rank": "0",
+              "fieldId": "@act3"
+            },
+            "@act4": {
+              "data": {
+                "value": "{{ f6a7b8c9-d0e1-2345-f123-666666666666[\"result\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@act4"
+            }
+          },
+          "content": "Daily Follow-up Summary - {{ trigger[\"triggerTime\"] }}",
+          "dueDate": "2026-01-06T17:00:00.000Z",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "xdYyYfpaF9gjdNob"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "CXvKmGwmnd5SQPx9": {
+      "id": "CXvKmGwmnd5SQPx9",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    },
+    "xdYyYfpaF9gjdNob": {
+      "id": "xdYyYfpaF9gjdNob",
+      "rank": "k",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}
